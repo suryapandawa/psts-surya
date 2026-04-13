@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PSTS Genap Susulan - PESAT</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* Custom Styles */
+        .hero-section {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+                        url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 80vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+
+        .hero-content {
+            background: rgba(0, 0, 0, 0.6);
+            padding: 40px;
+            border-radius: 15px;
+            max-width: 800px;
+        }
+
+        .footer {
+            background-color: #1a1a1a;
+            color: white;
+            padding: 40px 0 20px;
+        }
+
+        .btn-whatsapp {
+            background-color: #25d366;
+            color: white;
+            border: none;
+        }
+
+        .btn-whatsapp:hover {
+            background-color: #128c7e;
+            color: white;
+        }
+
+        .badge-baru {
+            background-color: #ff4d4d;
+            padding: 5px 15px;
+            border-radius: 5px;
+            font-size: 0.8rem;
+        }
+
+        .faq-image, .content-image {
+            border-radius: 15px;
+            width: 100%;
+            height: auto;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">PESAT</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link disabled" href="#">Disabled Menu</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Layanan</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Web Design</a></li>
+                            <li><a class="dropdown-item" href="#">Coding</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Produk</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">E-Book</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <form class="d-flex">
+                    <input class="form-control me-2" type="search" placeholder="Cari sesuatu...">
+                    <button class="btn btn-outline-light" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-section">
+        <div class="hero-content">
+            <h1 class="display-4 fw-bold">Selamat Datang di Website Kami</h1>
+            <p class="lead">Mempelajari HTML, CSS, dan framework dengan cara yang menyenangkan.</p>
+            <a href="#belajar" class="btn btn-primary btn-lg px-5">Mulai Belajar</a>
+        </div>
+    </section>
+
+    <div class="container my-5 py-5" id="belajar">
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <img src="foto/beautiful-sunrise-mountain-landscape.jpg" class="content-image mb-4 mb-md-0" alt="Coding Laptop">
+            </div>
+            <div class="col-md-6">
+                <h2>Materi Unggulan <span class="badge badge-baru">Baru</span></h2>
+                <p class="text-muted">Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita vel optio reiciendis eum, necessitatibus quo.</p>
+                <button class="btn btn-outline-dark">Baca Selengkapnya</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="container my-5">
+        <div class="row">
+            <div class="col-md-6">
+                <h3>FAQ (Pertanyaan Umum)</h3>
+                <p>Temukan jawaban dari pertanyaan yang sering ditanyakan di bawah ini.</p>
+                <button class="btn btn-success mb-4">Hubungi Tim Kami</button>
+                
+                <div class="accordion" id="faqAccordion">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+                                Pertanyaan Pertama?
+                            </button>
+                        </h2>
+                        <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Jawaban dari pertanyaan pertama ada di sini. Kami menyediakan tutorial lengkap HTML dasar.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+                                pertanyaan ke2
+                            </button>
+                        </h2>
+                        <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                terimakasih
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree">
+                                susulan apa ?
+                            </button>
+                        </h2>
+                        <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                susulan web design
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour">
+                                siapa ini
+                            </button>
+                        </h2>
+                        <div id="collapseFour" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                 surya pandawa xu7 
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 mt-4 mt-md-0">
+                <img src="foto/gabedejong-ameland-5651866.jpg" class="faq-image" alt="Collaboration">
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer text-center">
+        <div class="container">
+            <h4>Hubungi Kami</h4>
+            <div class="my-4">
+                <button class="btn btn-outline-light me-2"><i class="fas fa-envelope me-2"></i>Kirim Email</button>
+                <button class="btn btn-whatsapp"><i class="fab fa-whatsapp me-2"></i>Chat WhatsApp</button>
+            </div>
+            <div class="mb-4">
+                <p class="mb-1">Ikuti Kami:</p>
+                <a href="#" class="text-white me-3 fs-4"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="text-white fs-4"><i class="fab fa-youtube"></i></a>
+            </div>
+            <hr class="bg-light">
+            <p class="small mb-0">&copy; 2026 Nama Kamu. Hak Cipta Dilindungi.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
